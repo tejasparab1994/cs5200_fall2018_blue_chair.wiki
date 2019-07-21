@@ -13,7 +13,7 @@ To run on localhost follow these steps:
 1. Keep the port 5000 free in order to run the app.
 2. Clone this repository in any folder.
 3. npm install in Restofinder for any required modules.
-4. In every service, replace restofinder.rishabmalik.info with localhost:5000
+4. In every service, replace restofinder.tejasparab1.com with localhost:5000
 5. In RestoFinder, run "node server.js"
 6. Type in localhost:5000 in any web browser.
 
