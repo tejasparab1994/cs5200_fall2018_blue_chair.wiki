@@ -1,8 +1,7 @@
 Welcome to the cs5200_fall2018_blue_chair wiki!
 
 ### DISABLE ADBLOCK before testing the application since ADBLOCK blocks our advertisement service created through Angular.
-The project is deployed on the following URL: 
-project NOTE: Use chrome or firefox to test the app online.
+NOTE: Use chrome or firefox to test the app online.
 
 Website URL: http://restofinder.tejasparab1.com/
 
